@@ -1,0 +1,56 @@
+.warego-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: inherit;
+}
+
+.warego-icon {
+    width: 50px;
+    height: 50px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.warego-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.warego-text {
+    font-size: 1.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.5px;
+}
+
+[data-theme="dark"] .warego-text {
+    background: linear-gradient(135deg, #a5b4fc 0%, #818cf8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.warego-logo:hover .warego-text {
+    filter: brightness(1.2);
+}
+
+[data-theme="dark"] .warego-logo:hover .warego-text {
+    filter: brightness(1.2);
+}
+
+@media (max-width: 768px) {
+    .warego-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .warego-text {
+        font-size: 1.25rem;
+    }
+}
